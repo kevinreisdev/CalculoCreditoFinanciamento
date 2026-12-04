@@ -1,0 +1,8 @@
+# Versões fixadas e testadas juntas. Funcionam em Python 3.11, 3.12 e 3.13.
+# (NumPy 2.5+ já não suporta 3.11, por isso fixamos a 2.4.6.)
+tensorflow==2.20.0
+keras==3.16.0
+streamlit==1.68.0
+numpy==2.4.6
+pandas==3.0.5
+pytest==9.1.1
